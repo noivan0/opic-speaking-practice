@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>토익스피킹·오픽 연습 타이머 — 질문 뽑고 말하고 자가점검 | 김두시 도구 샘플</title>
+<meta name="description" content="토익스피킹 연습, 어떻게 해야 할까요? 실전 질문을 뽑아 60·90초 타이머로 말하고, 받아쓴 문장의 단어 수와 FACT 4영역 체크리스트로 감점 지점을 스스로 확인하는 무료 연습 샘플입니다.">
+<link rel="canonical" href="https://noivan0.github.io/opic-speaking-practice/">
+<meta property="og:title" content="토익스피킹·오픽 연습 타이머">
+<meta property="og:description" content="질문 뽑기 → 타이머로 말하기 → 단어 수·체크리스트 자가점검. 브라우저 안에서만 동작합니다.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"토익스피킹·오픽 연습 타이머","applicationCategory":"EducationalApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"url":"https://noivan0.github.io/opic-speaking-practice/","inLanguage":"ko","dateModified":"2026-12-28"}
+</script>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;background:#f7f5f0;color:#1c1a17;line-height:1.65}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:28px;line-height:1.3}h2{font-size:20px;margin-top:36px}
+.card{background:#fff;border:1px solid #e3ddd2;border-radius:14px;padding:20px;margin:16px 0}
+button{background:#1c1a17;color:#fff;border:0;border-radius:10px;padding:11px 18px;font-size:15px;cursor:pointer;margin:4px 6px 4px 0}
+button.alt{background:#fff;color:#1c1a17;border:1px solid #1c1a17}
+#prompt{font-size:19px;font-weight:600;min-height:56px}
+#timer{font-size:44px;font-variant-numeric:tabular-nums;font-weight:700}
+textarea{width:100%;box-sizing:border-box;min-height:110px;border:1px solid #cfc8ba;border-radius:10px;padding:12px;font-size:15px}
+label{display:block;margin:8px 0}.muted{color:#6b655a;font-size:14px}
+a{color:#8a4b00}
+</style>
+</head>
+<body><main>
+<h1>토익스피킹 연습, 어떻게 해야 할까요?</h1>
+<p><strong>짧은 답:</strong> 질문을 뽑아 제한 시간 안에 실제로 소리 내어 말하고, 말한 내용을 받아써 단어 수와 감점 지점을 확인하는 순환을 반복하세요. 이 페이지에서 바로 그 순환을 연습할 수 있습니다.</p>
+
+<div class="card">
+<div id="prompt">아래 버튼으로 실전형 질문을 뽑으세요.</div>
+<button id="draw">질문 뽑기</button>
+<button class="alt" data-sec="60">60초 타이머</button>
+<button class="alt" data-sec="90">90초 타이머</button>
+<div id="timer">0:00</div>
+<p class="muted">타이머가 도는 동안 소리 내어 답하세요. 멈추는 지점이 곧 연습 지점입니다.</p>
+</div>
+
+<div class="card">
+<h2 style="margin-top:0">말한 내용 받아쓰기</h2>
+<textarea id="script" placeholder="방금 말한 내용을 기억나는 대로 적어 보세요."></textarea>
+<p id="stats" class="muted">단어 수 0</p>
+</div>
+
+<h2>자가점검 체크리스트 (FACT 4영역)</h2>
+<div class="card" id="checks">
+<label><input type="checkbox"> 과제: 질문이 묻는 것에 직접 답했는가</label>
+<label><input type="checkbox"> 맥락: 배경·이유·예시를 붙여 답을 확장했는가</label>
+<label><input type="checkbox"> 정확성: 시제·주어-동사 일치가 무너지지 않았는가</label>
+<label><input type="checkbox"> 발화형태: 문장 단위로 이어 말했는가 (단어 나열 아님)</label>
+<label><input type="checkbox"> 지속성: 중간에 오래 멈추지 않고 끝까지 말했는가</label>
+<p id="score" class="muted">체크 0/5</p>
+</div>
+
+<h2>연습 순서</h2>
+<ol>
+<li>질문을 뽑고 10초 안에 답의 뼈대(결론→이유→예시)를 정합니다.</li>
+<li>60초 또는 90초 타이머로 소리 내어 답합니다.</li>
+<li>말한 내용을 받아쓰고 단어 수와 체크리스트로 감점 지점을 찾습니다.</li>
+<li>같은 질문을 한 번 더, 이번에는 감점 지점 하나만 고쳐서 말합니다.</li>
+</ol>
+
+<h2>등급·감점 근거까지 받고 싶다면</h2>
+<p>이 샘플은 자가점검용입니다. 실제 음성을 인식해 ACTFL FACT 4영역 기준으로 등급과 문항별 감점 근거를 받는 전체 도구는 <a href="https://kimdoosi.com/tools/opic-ai/">김두시 토익스피킹·오픽 말하기 채점</a>에서 무료 1문항부터 쓸 수 있습니다. 음성 파일은 서버로 전송하지 않습니다.</p>
+<p class="muted">2026-12-28 확인. 이 페이지는 브라우저 안에서만 동작하며 입력 내용을 전송하지 않습니다.</p>
+</main>
+<script>
+const PROMPTS=[
+"Tell me about your hometown. What do you like most about living there?",
+"Describe a memorable trip you took. Where did you go, and what happened?",
+"What do you usually do on weekends? Walk me through a typical Saturday.",
+"Tell me about a hobby you enjoy. How did you get started?",
+"Describe your workplace or school. What does a normal day look like?",
+"Talk about a movie or book you liked recently. Why did it stay with you?",
+"What kind of food do you like to cook or eat? Describe how it is made.",
+"Tell me about a friend or family member who influenced you.",
+"Describe a problem you solved recently. What did you do?",
+"What would you do if you had a month of free time?"];
+let last=-1;
+document.getElementById('draw').onclick=()=>{let i;do{i=Math.floor(Math.random()*PROMPTS.length)}while(i===last);last=i;
+document.getElementById('prompt').textContent=PROMPTS[i];};
+let iv=null;
+document.querySelectorAll('[data-sec]').forEach(b=>b.onclick=()=>{clearInterval(iv);let s=+b.dataset.sec;
+const t=document.getElementById('timer');const show=()=>t.textContent=Math.floor(s/60)+":"+String(s%60).padStart(2,'0');show();
+iv=setInterval(()=>{s--;show();if(s<=0)clearInterval(iv);},1000);});
+const sc=document.getElementById('script');
+sc.oninput=()=>{const w=sc.value.trim()?sc.value.trim().split(/\s+/).length:0;
+document.getElementById('stats').textContent="단어 수 "+w+(w?" · 60초 기준 분당 약 "+w+"단어, 90초 기준 분당 약 "+Math.round(w/1.5)+"단어":"");};
+document.getElementById('checks').onchange=()=>{const n=document.querySelectorAll('#checks input:checked').length;
+document.getElementById('score').textContent="체크 "+n+"/5"+(n===5?" — 같은 질문으로 한 번 더 말해 보세요.":"");};
+</script>
+</body></html>
