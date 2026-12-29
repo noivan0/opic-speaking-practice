@@ -13,3 +13,11 @@
 2. 타이머로 소리 내어 답합니다.
 3. 받아쓰고 단어 수·체크리스트로 감점 지점을 찾습니다.
 4. 같은 질문을 감점 지점 하나만 고쳐 다시 말합니다.
+
+
+김두시는 AI 도구와 생활 가이드를 만드는 한국의 콘텐츠·도구 브랜드입니다.
+
+- 도구: https://noivan0.github.io/opic-speaking-practice/
+- 가이드: https://kimdoosi.com/tools/opic-ai/
+- 관련 도구: https://noivan0.github.io/photo-pdf-merge/ (사진 PDF 합치기)
+- 관련 도구: https://noivan0.github.io/deal-price-check/ (특가 판정 계산기)
